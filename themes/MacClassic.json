@@ -1,0 +1,43 @@
+{
+  "BasicColors": {
+    "Window": "#FFFFFF",
+    "WindowBorder": "#CCCCCC",
+    "TitleBar": "#EDEDED",
+    "ToolBar": "#F5F5F5",
+    "Popup": "#FFFFFF",
+    "Contents": "#FFFFFF",
+    "Badge": "#4D97FF",
+    "BadgeFG": "#FFFFFF",
+    "Conflict": "#C5060B",
+    "ConflictForeground": "#FFFFFF",
+    "Border0": "#CCCCCC",
+    "Border1": "#DDDDDD",
+    "Border2": "#EEEEEE",
+    "FlatButton.Background": "#EDEDED",
+    "FlatButton.BackgroundHovered": "#DDDDDD",
+    "FG1": "#000000",
+    "FG2": "#666666",
+    "Diff.EmptyBG": "#F0F0F0",
+    "Diff.AddedBG": "#D4EDDA",
+    "Diff.DeletedBG": "#F8D7DA",
+    "Diff.AddedHighlight": "#A8E6A1",
+    "Diff.DeletedHighlight": "#F5A8AD",
+    "SystemAccentColor": "#0066FF",
+    "Link": "#0066FF"
+  },
+  "GraphPenThickness": 2,
+  "GraphColors": [
+    "#0066FF",
+    "#036A07",
+    "#C5060B",
+    "#585CF6",
+    "#0000A2",
+    "#318495",
+    "#6D79DE",
+    "#B90690",
+    "#0C450D",
+    "#3C4C72",
+    "#21439C",
+    "#1C02FF"
+  ]
+}
